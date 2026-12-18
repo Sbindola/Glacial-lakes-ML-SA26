@@ -22,6 +22,9 @@ GLID_glacial_lakes_ML/
 └── GLID_S2_2018_L1C/                -> 97 Sentinel-2 cells (shared separately in OneDrive, about 17 GB)
 ```
 
+**Sentinel-2 cells (about 17 GB, not on GitHub):** [OneDrive folder GLID_S2_2018_L1C](https://unils-my.sharepoint.com/:f:/r/personal/matteo_bertolazzi_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmatteo%5Fbertolazzi%5Funil%5Fch%2FDocuments%2FGLID%5FS2%5F2018%5FL1C&share=cgoBGyFsrgGkT7LwnwIGdCcZEgUDcU6LWCXvvDHd1iNGMBsrjQ).
+Download the folder and copy it to `MyDrive/GLID_S2_2018_L1C/`.
+
 ## How to reproduce
 
 1. **Copy the two data folders to the root of your Google Drive**, keeping their names:
